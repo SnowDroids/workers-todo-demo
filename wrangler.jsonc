@@ -1,0 +1,36 @@
+{
+  "name": "workers-todo-demo",
+  "main": "@astrojs/cloudflare/entrypoints/server",
+  "compatibility_date": "2025-05-21",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist"
+  },
+
+  // ── EXERCISE 1: Uncomment the block below to enable D1 ────────────────────
+  // "d1_databases": [
+  //   {
+  //     "binding": "DB",
+  //     "database_name": "todo-db",
+  //     "database_id": "local"  // Replace with the real ID from `wrangler d1 create todo-db`
+  //   }
+  // ],
+
+  // ── EXERCISE 2: Uncomment the block below to enable Workers AI ────────────
+  // "ai": {
+  //   "binding": "AI"
+  // },
+
+  // ── EXERCISE 3: Uncomment the blocks below to enable Durable Objects ──────
+  // "durable_objects": {
+  //   "bindings": [
+  //     { "name": "TODO_LIST", "class_name": "TodoList" }
+  //   ]
+  // },
+  // "migrations": [
+  //   {
+  //     "tag": "v1",
+  //     "new_classes": ["TodoList"]
+  //   }
+  // ]
+}

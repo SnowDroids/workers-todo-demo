@@ -1,0 +1,14 @@
+---
+import Layout from "../layouts/Layout.astro";
+import TodoList from "../components/TodoList";
+// ── EXERCISE 2: Uncomment the line below to enable the AI Chat component ──
+// import AiChat from "../components/AiChat";
+---
+
+<Layout title="Cloudflare To-Do">
+  <div>
+    <TodoList client:load />
+  </div>
+  <!-- EXERCISE 2: Uncomment the line below to render the AI Chat panel -->
+  <!-- <div><AiChat client:load /></div> -->
+</Layout>
